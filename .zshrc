@@ -1,7 +1,3 @@
-for file in "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/"*.sh; do
-  source "$file"
-done
-
 zstyle :compinstall filename "$HOME/.zshrc"
 # === Move files to XDG directories
 XDG_DATA_HOME=${XDG_DATA_HOME:-${HOME}/.local/share}
@@ -124,5 +120,9 @@ if [ "$XDG_SESSION_TYPE" != "wayland" ]; then
   # https://superuser.com/questions/520980/how-to-force-gpg-to-use-console-mode-pinentry-to-prompt-for-passwords
   export GPG_TTY=$(tty)
 fi
+
+for file in "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/"*.sh; do
+  source "$file"
+done
 
 test -f ~/.profile && source ~/.profile
