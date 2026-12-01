@@ -34,3 +34,14 @@ vim.g.suda_smart_edit = 1
 vim.keymap.set({ 'n', 'v' }, '<Del>', '"_x')
 -- Delete key deletes instead of cutting
 vim.keymap.set('v', '<Del>', '"_d')
+
+vim.o.cursorline = true -- Highlight the line where the cursor is
+vim.o.scrolloff = 10    -- Keep this many lines between the cursor and egde line
+vim.o.list = true       -- Show <tab> and trailing spaces
+
+-- Configure folding
+vim.o.foldmethod = "expr"
+vim.o.foldexpr = "v:lua.vim.lsp.foldexpr()"
+vim.o.foldlevel = 99
+vim.o.foldlevelstart = 99
+vim.o.foldenable = true
