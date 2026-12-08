@@ -2,3 +2,4 @@
 # shellcheck disable=2034
 PACKAGER="Vsevolod Stopchanskyi <vse.stopchanskyi@gmail.com>"
 OPTIONS+=(!debug)
+MAKEFLAGS="-j$(nproc)"
