@@ -1,3 +1,6 @@
 if [ -x "$PREFIX/bin/keyguard-android-ssh-agent" ]; then
   eval "$("$PREFIX/bin/keyguard-android-ssh-agent" --ensure -a "$PREFIX/tmp/keyguard-ssh-agent.sock")"
 fi
+if [ -x "$PREFIX/bin/keyguard-android-gpg-agent" ]; then
+  eval "$("$PREFIX/bin/keyguard-android-gpg-agent")"
+fi
