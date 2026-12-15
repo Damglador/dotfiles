@@ -36,7 +36,7 @@ vim.keymap.set({ 'n', 'v' }, '<Del>', '"_x')
 vim.keymap.set('v', '<Del>', '"_d')
 
 vim.o.cursorline = true -- Highlight the line where the cursor is
-vim.o.scrolloff = 10    -- Keep this many lines between the cursor and egde line
+vim.o.scrolloff = 5     -- Keep this many lines between the cursor and egde line
 vim.o.list = true       -- Show <tab> and trailing spaces
 
 -- Configure folding
